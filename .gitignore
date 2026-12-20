@@ -1,0 +1,4 @@
+.training/
+.venv/
+__pycache__/
+*.py[cod]
